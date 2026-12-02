@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: |cff1784d1ElvUI|r pfQuest Minimap Pins Fix
+## Notes: Prevents ElvUI's square minimap mask from clipping pfQuest minimap pins.
+## Author: Custom
+## Version: 1.0
+## Dependencies: ElvUI
+## OptionalDeps: pfQuest, pfQuest-turtle, pfQuest-loader
+
+ElvUI_pfQuestPins.lua
